@@ -28,6 +28,7 @@ const tags = resolveHead(meta, { notFound });
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f8fafc" />
     <meta name="color-scheme" content="light" />
+    <meta name="monetag" content="821cbd30cb88082924b6613034e27095" />
     {
       tags.map((t) =>
         t.tag === "title" ? <title>{t.text}</title> : t.tag === "meta" ? <meta {...t.attrs} /> : <link {...t.attrs} />,
